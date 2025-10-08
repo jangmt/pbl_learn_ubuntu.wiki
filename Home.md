@@ -28,7 +28,9 @@
     2.  **金鑰認證**：使用 `ssh-keygen` 建立金鑰，取代傳統的密碼登入。
     3.  **鞏固 SSH 服務**：修改 `sshd_config`，關閉密碼與 root 登入。
 * **學習成果：** 掌握伺服器連線的基礎診斷技能，並完成從密碼登入到 SSH 金鑰認證的關鍵安全升級。
+----
 * **完整閱讀：** [[網路診斷與 SSH 安全強化|Network diagnostics and SSH security enhancements]]
+* **完整閱讀：** [[設定多人共用的安全 Web 目錄|Set up a secure web directory for multiple users]]
 ---
 
 ## 第二章：【網路地圖】TCP/IP 核心概念與 IP 位址詳解
@@ -48,6 +50,7 @@
     1.  建立 `sudo` 使用者，設定 `ufw` 防火牆，安裝 `chrony` 校時。
     2.  學習使用 `htop`, `vmstat`, `iostat`, `df`, `du` 等 CLI 工具監控系統資源。
 * **學習成果：** 完成伺服器基礎設定，並學會使用一套 CLI 工具來「看透」伺服器的內部運行狀態。
+---
 * **完整閱讀：** [[系統強化與資源監控|System hardening and resource monitoring]]
 ---
 
@@ -57,6 +60,7 @@
     1.  安裝 Nginx 並設定多個 **Server Block**（虛擬主機）。
     2.  學習使用 `tail -f` 即時追蹤 `access.log` 與 `error.log`。
 * **學習成果：** 掌握 Nginx 虛擬主機設定，並學會了問題排查的第一步：查看日誌。
+---
 * **完整閱讀：** [[Nginx 網站伺服器與日誌初探|A Primer on Nginx Web Servers and Logs]]
 ---
 
