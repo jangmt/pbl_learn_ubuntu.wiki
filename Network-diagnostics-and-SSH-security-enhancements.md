@@ -105,4 +105,4 @@
     * **最終驗證 (警告！)：** 在重啟服務前，請務必開啟一個新終端機視窗，並成功透過金鑰登入，以防自己被鎖在伺服器之外。
 
 ---
-[回到索引](https://github.com/jangmt/pbl_learn_ubuntu)
+[回到索引](https://github.com/jangmt/pbl_learn_ubuntu/wiki)
