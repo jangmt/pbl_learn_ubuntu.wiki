@@ -92,7 +92,7 @@
 * **操作 (在已登入的伺服器上執行)：**
     1.  **編輯 SSH 設定檔：**
         ```bash
-        sudo nano /etc/ssh/hd_config
+        sudo nano /etc/ssh/sshd_config
         ```
     2.  **修改參數：** 找到 `PasswordAuthentication` 這一行，將其值改為 `no`。
         ```ini
